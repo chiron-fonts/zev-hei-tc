@@ -1,5 +1,8 @@
 {
-    "name": "zev-hei-tc-webfont",
+    "name": "@chiron-fonts/zev-hei-tc-webfont",
+    "publishConfig": {
+        "access": "public"
+    },
     "version": "0.0.8",
     "description": "Webfont version of Zev Hei TC, a Traditional Chinese typeface.",
     "keywords": [

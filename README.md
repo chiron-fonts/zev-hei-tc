@@ -101,5 +101,8 @@ Zev Hei TC 宙黑體
 
 使用授權
 --------------------
-本字型採用 [OFL-1.1](https://openfontlicense.org/) 授權，詳情請參閱[LICENSE.md](LICENSE.md)。
+本字型採用 [OFL-1.1](https://openfontlicense.org/) 授權，詳情請參閱 [LICENSE.md](LICENSE.md)。
 
+贊助
+--------------------
+宙黑體屬於個人開發的字型產品，完全免費。假如滿意我在「昭源字體」或「宙黑體」所做的工作，而想表達心意或支持，[歡迎通過 Paypal.me 捐助本人](https://www.paypal.com/paypalme/tamcyhk)，金額不拘，先此致謝。

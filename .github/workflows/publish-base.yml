@@ -1,0 +1,34 @@
+name: Publish woff2 npm package
+
+on:
+    workflow_call:
+        inputs:
+            directory:
+                description: 'Directory'
+                type: string
+                required: true
+
+permissions:
+    id-token: write  # Required for OIDC
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            -   uses: actions/checkout@v4
+                with:
+                    sparse-checkout: |
+                        ${{inputs.directory}}
+                env:
+                    DIRECTORY: ${{inputs.directory}}
+            -   uses: actions/setup-node@v4
+                with:
+                    node-version: '20'
+                    registry-url: https://registry.npmjs.org/
+            # Ensure npm 11.5.1 or later is installed for trusted publishing
+            -   name: Update npm
+                run: npm install -g npm@latest
+            -   run: |
+                    mv npm-package-readme.md README.md
+                    npm publish
+                working-directory: ${{inputs.directory}}

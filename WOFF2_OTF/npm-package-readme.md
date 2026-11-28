@@ -14,50 +14,37 @@ project's [Github repository](https://github.com/chiron-fonts/zev-hei-tc) for a 
 To use this webfont, install the package first:
 
 ```bash
-npm install chiron-hei-hk-webfont 
+npm install zev-hei-tc-webfont
 ```
 
 Then, include the `css/vf.css` file in your web page. For instance, if you use [webpack](https://webpack.js.org/), you
 would import the font's CSS file with the following statement:
 
 ```css
-@import '~chiron-hei-hk-webfont/css/vf.css';
+@import '~zev-hei-tc-webfont/css/vf.css';
 ```
 
-Finally, set the `font-family` property to `Chiron Hei HK WS`:
+Finally, set the `font-family` property to `ZevHeiTC-F Web` or ZevHeiTC-N Web`:
 
 ```css
 body {
-    font-family: "Chiron Hei HK WS", sans-serif;
+    font-family: "ZevHeiTC-F Web", sans-serif; # For the "F" variant
+    font-family: "ZevHeiTC-N Web", sans-serif; # For the "N" variant
 }
 ```
 
-You can use the `font-weight` CSS property to set the desired boldness. The following table shows the default static
-font weights and their corresponding `font-weight` values. As a variable font, you may also specify any value between
-200 and 900.
+You can use the `font-weight` CSS property to set the desired boldness. Valid values are from 200 to 900.
 
-| Font Weight | CSS `font-weight` value |
-|-------------|-------------------------|
-| ExtraLight  | 200                     |
-| Light       | 300                     |
-| Normal      | 350                     |
-| Regular     | 400                     |
-| Medium      | 500                     |
-| SemiBold    | 600                     |
-| Bold        | 700                     |
-| Heavy       | 900                     |
-
-In addition, you can tweak the glyph space accommodation in the em-box via the font's "PADG" axis. For instance:
+In addition, you can tweak the font-width via the `font-width` property, and the ideograph spacing through the `PADG` axis. For instance:
 
 ```css
 p {
-    font-variation-settings: "PADG" 6;
+    font-width: 75%;
+    font-variation-settings: "IDSP" 10;
 }
 ```
 
-The PADG axis range is valid between 0 and 10. If unspecified, the default value is 0.”
-
 ## License
 
-Chiron Hei HK is licensed under the SIL Open Font License, Version 1.1. The full text of the license is available
+ZevHei TC is licensed under the SIL Open Font License, Version 1.1. The full text of the license is available
 at [https://scripts.sil.org/OFL_web](https://scripts.sil.org/OFL_web).
